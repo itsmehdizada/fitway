@@ -1,0 +1,14 @@
+{
+  "name": "fitway-website",
+  "version": "2.0.0",
+  "description": "FITWAY — Bakının ən tam fitness ekosistemi. Azərbaycan dilindəki tam veb sayt.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev":   "node server.js"
+  },
+  "keywords": ["fitness", "gym", "baku", "azerbaijan", "fitway"],
+  "author": "Fitway",
+  "license": "MIT",
+  "engines": { "node": ">=14.0.0" }
+}

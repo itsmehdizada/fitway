@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fitway — Bakının ən tam fitness ekosistemi. Gym, Qida, Mağaza. Fövqi Əfəndi tərəfindən.">
+  <title>FITWAY — Limitlərini Aş</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     NAV
+══════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a href="#" class="nav__logo">FITWAY</a>
+
+  <ul class="nav__links">
+    <li><a href="#haqqimizda">Haqqımızda</a></li>
+    <li><a href="#murbiebler">Məşqçilər</a></li>
+    <li><a href="#planlar">Planlar</a></li>
+    <li><a href="#qida">Qida</a></li>
+    <li><a href="#elaqe">Əlaqə</a></li>
+  </ul>
+
+  <a href="#elaqe" class="nav__cta">İndi Qoşul</a>
+
+  <button class="nav__hamburger" id="hamburger" aria-label="Menyu" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="nav__drawer" id="drawer">
+  <a href="#haqqimizda" onclick="toggleNav()">Haqqımızda</a>
+  <a href="#murbiebler" onclick="toggleNav()">Məşqçilər</a>
+  <a href="#planlar"    onclick="toggleNav()">Planlar</a>
+  <a href="#qida"       onclick="toggleNav()">Qida</a>
+  <a href="#elaqe"      onclick="toggleNav()">Əlaqə</a>
+  <a href="#elaqe" class="btn-primary" onclick="toggleNav()">İndi Qoşul</a>
+</div>
+
+
+<!-- ══════════════════════════════
+     HERO
+══════════════════════════════ -->
+<section class="hero" id="ana">
+  <div class="hero__bg"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <div class="hero__badge">Premium Fitness Ekosistemi</div>
+    <h1 class="hero__title">LİMİTLƏRİNİ<br><span>AŞ.</span></h1>
+    <p class="hero__desc">
+      Bakının ən tam fitness ekosistemi. Ən müasir avadanlıq, elmi əsaslı qida
+      və premium əlavələrlə hər məqsədinə çat.
+      <br><strong style="color:var(--white)">Gym · Qida · Mağaza</strong>
+    </p>
+    <div class="hero__btns">
+      <a href="#elaqe"    class="btn-primary">Məşqə Başla</a>
+      <a href="#haqqimizda" class="btn-outline">Fitway-i Kəşf Et</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     STATS
+══════════════════════════════ -->
+<div class="stats" id="stats-bar">
+  <div class="stat">
+    <div class="stat__num"><span id="cnt1">0</span>K<em>+</em></div>
+    <div class="stat__label">Üzv Cəmiyyəti</div>
+  </div>
+  <div class="stat">
+    <div class="stat__num"><span id="cnt2">0</span><em>+</em></div>
+    <div class="stat__label">İl Fəaliyyətdə</div>
+  </div>
+  <div class="stat">
+    <div class="stat__num"><span id="cnt3">0</span></div>
+    <div class="stat__label">Fitness Xidməti</div>
+  </div>
+  <div class="stat">
+    <div class="stat__num"><span id="cnt4">0</span><em>★</em></div>
+    <div class="stat__label">Ulduz Reytinq</div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════
+     PILLARS
+══════════════════════════════ -->
+<section class="pillars" id="haqqimizda">
+  <div class="pillars__header">
+    <div class="reveal">
+      <span class="section-tag">Ekosistem</span>
+      <h2 class="section-title">BİR BREND.<br>ÜÇ SÜTUN.</h2>
+    </div>
+    <p class="pillars__desc reveal d1">
+      İnsanın performansına bütöv yanaşma. Məşq, qidalanma və
+      əlavə qida maddələrini bir damın altında birləşdiririk —
+      sən yalnız nəticəyə fokuslan.
+    </p>
+  </div>
+
+  <div class="pillars__grid">
+
+    <!-- GYM -->
+    <div class="pillar-card reveal d1">
+      <img class="pillar-card__img"
+           src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80"
+           alt="Fitway Gym">
+      <div class="pillar-card__overlay">
+        <div class="pillar-card__tag">Fitway Gym</div>
+        <div class="pillar-card__title">DAHA SƏRT<br>MƏŞQ ET</div>
+        <p class="pillar-card__desc">
+          Ən müasir avadanlıq, funksional məşq zonaları və seçilmiş
+          peşəkar məşqçilərimiz səni limitlərindən kənara çıxaracaq.
+        </p>
+        <a href="#murbiebler" class="pillar-card__link">Gym-i Kəşf Et</a>
+      </div>
+    </div>
+
+    <!-- FOOD -->
+    <div class="pillar-card reveal d2">
+      <img class="pillar-card__img"
+           src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=900&q=80"
+           alt="Fitway Food">
+      <div class="pillar-card__overlay">
+        <div class="pillar-card__tag">Fitway Food</div>
+        <div class="pillar-card__title">DAHA AĞILLI<br>QİDALAN</div>
+        <p class="pillar-card__desc">
+          Aşpazlar tərəfindən hazırlanan makro tarazlı yemək planları —
+          kimyəvi əlavə yoxdur, yalnız təbii məhsullar. Paytaxt ərazisinə
+          vaxtında çatdırılır.
+        </p>
+        <a href="#qida" class="pillar-card__link">Menyu Gör</a>
+      </div>
+    </div>
+
+    <!-- STORE -->
+    <div class="pillar-card reveal d3">
+      <img class="pillar-card__img"
+           src="https://images.unsplash.com/photo-1579722820308-d74e571900a9?w=900&q=80"
+           alt="Fitway Store">
+      <div class="pillar-card__overlay">
+        <div class="pillar-card__tag">Fitway Store</div>
+        <div class="pillar-card__title">YANACAQ<br>DOLDUR</div>
+        <p class="pillar-card__desc">
+          Almaniyanın ən keyfiyyətli brendlərindən gətirilmiş premium
+          əlavə qidalar, idman paltarları və aksessuarlar — nəticəni
+          maksimuma çatdırmaq üçün hər şey.
+        </p>
+        <a href="#" class="pillar-card__link">Mağazaya Get</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     MISSION
+══════════════════════════════ -->
+<div class="mission">
+  <div class="mission__image">
+    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=80"
+         alt="Fövqi Əfəndi — Kurucu">
+    <div class="mission__founder">
+      <div class="mission__founder-name">Fövqi Əfəndi</div>
+      <div class="mission__founder-title">Qurucu və Baş Məşqçi</div>
+    </div>
+  </div>
+
+  <div class="mission__content reveal">
+    <span class="section-tag">Missiyamız</span>
+    <h2 class="section-title">BİZ SADƏCƏ<br>MƏŞQ ETMİRİK.<br><span>BİZ İDMANÇI<br>YETİŞDİRİRİK.</span></h2>
+    <p class="mission__text">
+      İdman həyat tərzinin əvəzolunmaz bir hissəsidir. Tanınmış idmançı
+      Fövqi Əfəndi tərəfindən qurulan Fitway, sadə amma güclü bir
+      fəlsəfədən doğuldu: həqiqi transformasiya bütöv yanaşma tələb edir.
+    </p>
+    <p class="mission__text">
+      Biz Bakının ilk inteqrativ fitness ekosistemini yaratdıq — elit
+      məşq, real vaxt qidalanması və premium əlavə qidaları bir çatı
+      altında birləşdirərək uzunmüddətli nəticələr verən proqramlar
+      təqdim edirik. Hər proqram, hər yemək, hər məhsul — sənin
+      limitlərini qırmaq üçün hazırlanıb.
+    </p>
+    <div class="mission__stats">
+      <div class="mission__stat">
+        <div class="mission__stat-num">10<em>+</em></div>
+        <div class="mission__stat-label">İl Təcrübə</div>
+      </div>
+      <div class="mission__stat">
+        <div class="mission__stat-num">500<em>+</em></div>
+        <div class="mission__stat-label">Məşq Edilmiş İdmançı</div>
+      </div>
+      <div class="mission__stat">
+        <div class="mission__stat-num">24<em>K</em></div>
+        <div class="mission__stat-label">Aktiv Üzv</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════
+     COACHES
+══════════════════════════════ -->
+<section class="coaches" id="murbiebler">
+  <div class="coaches__header reveal">
+    <span class="section-tag">Ekspert Məşqçilər</span>
+    <h2 class="section-title">ƏNLƏRLƏ MƏŞQ ET</h2>
+  </div>
+
+  <div class="coaches__grid">
+
+    <div class="coach-card reveal d1">
+      <div class="coach-card__img-wrap">
+        <img src="https://images.unsplash.com/photo-1597347343908-2937e7dcc560?w=600&q=80"
+             alt="Fövqi Əfəndi">
+        <div class="coach-card__badge">Baş Məşqçi</div>
+      </div>
+      <div class="coach-card__info">
+        <div class="coach-card__name">Fövqi Əfəndi</div>
+        <div class="coach-card__spec">Güc və Kondisiya</div>
+        <div class="coach-card__socials">
+          <a href="https://www.instagram.com/fitway_gym/" target="_blank" title="Instagram">IG</a>
+          <a href="#" title="Facebook">FB</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="coach-card reveal d2">
+      <div class="coach-card__img-wrap">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80"
+             alt="Leyla Əliyeva">
+        <div class="coach-card__badge">Qida Koçu</div>
+      </div>
+      <div class="coach-card__info">
+        <div class="coach-card__name">Leyla Əliyeva</div>
+        <div class="coach-card__spec">Qidalanma və Həyat Tərzi</div>
+        <div class="coach-card__socials">
+          <a href="https://www.instagram.com/fitway_food/" target="_blank" title="Instagram">IG</a>
+          <a href="#" title="Facebook">FB</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="coach-card reveal d3">
+      <div class="coach-card__img-wrap">
+        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80"
+             alt="Miras Bəkəyev">
+        <div class="coach-card__badge">Güc Məşqçisi</div>
+      </div>
+      <div class="coach-card__info">
+        <div class="coach-card__name">Miras Bəkəyev</div>
+        <div class="coach-card__spec">Pauerliftinq Məşqçisi</div>
+        <div class="coach-card__socials">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="coach-card reveal d4">
+      <div class="coach-card__img-wrap">
+        <img src="https://images.unsplash.com/photo-1584466977773-e625c37cdd50?w=600&q=80"
+             alt="Elif Məmmədova">
+        <div class="coach-card__badge">Kardio Məşqçisi</div>
+      </div>
+      <div class="coach-card__info">
+        <div class="coach-card__name">Elif Məmmədova</div>
+        <div class="coach-card__spec">Qaçış Məşqçisi</div>
+        <div class="coach-card__socials">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="TikTok">TK</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     PRICING
+══════════════════════════════ -->
+<section class="pricing" id="planlar">
+  <div class="pricing__header reveal">
+    <span class="section-tag">Üzvlük Seçimləri</span>
+    <h2 class="section-title">PLANINI SEÇ</h2>
+  </div>
+
+  <div class="pricing__grid">
+
+    <!-- 8 Seans -->
+    <div class="price-card reveal d1">
+      <div class="price-card__sessions">8 Seans</div>
+      <div class="price-card__amount"><sup>₼</sup>64</div>
+      <div class="price-card__period">/ ay</div>
+      <hr class="price-card__divider">
+      <ul class="price-card__features">
+        <li>Həftədə 2x Məşq</li>
+        <li>Soyunma Otağı Girişi</li>
+        <li>Pulsuz Su</li>
+        <li class="unavailable">Sauna &amp; Buxar Otağı</li>
+        <li class="unavailable">Fitway Food'da 20% Endirim</li>
+        <li class="unavailable">Fitway Supplements</li>
+      </ul>
+      <button class="btn-plan btn-plan--outline" onclick="scrollToContact()">Plan Seç</button>
+    </div>
+
+    <!-- 12 Seans FEATURED -->
+    <div class="price-card price-card--featured reveal d2">
+      <div class="price-card__badge">Ən Populyar ⚡</div>
+      <div class="price-card__sessions">12 Seans</div>
+      <div class="price-card__amount"><sup>₼</sup>100</div>
+      <div class="price-card__period">/ ay</div>
+      <hr class="price-card__divider">
+      <ul class="price-card__features">
+        <li>Həftədə 3x Məşq</li>
+        <li>Soyunma Otağı + Dəsmal Xidməti</li>
+        <li>Pulsuz Su &amp; Qəhvə</li>
+        <li>Sauna &amp; Buxar Otağı</li>
+        <li>Fitway Food'da 20% Endirim</li>
+        <li class="unavailable">Fitway Supplements</li>
+      </ul>
+      <button class="btn-plan btn-plan--solid" onclick="scrollToContact()">Plan Seç</button>
+    </div>
+
+    <!-- Limitsiz -->
+    <div class="price-card reveal d3">
+      <div class="price-card__sessions">Limitsiz</div>
+      <div class="price-card__amount"><sup>₼</sup>150</div>
+      <div class="price-card__period">/ ay</div>
+      <hr class="price-card__divider">
+      <ul class="price-card__features">
+        <li>Limitsiz Giriş</li>
+        <li>VIP Soyunma Otağı</li>
+        <li>Sauna &amp; Buxar Otağı</li>
+        <li>Bütün Premium Dərslər</li>
+        <li>Fitway Food'da 30% Endirim</li>
+        <li>Fitway Supplements Hədiyyəsi</li>
+      </ul>
+      <button class="btn-plan btn-plan--outline" onclick="scrollToContact()">Plan Seç</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     FOOD
+══════════════════════════════ -->
+<section class="food" id="qida">
+  <div class="food__content reveal">
+    <span class="section-tag">Fitway Food</span>
+    <h2 class="section-title">PERFORMANSINı<br>YANACAQLA.</h2>
+    <p class="food__text">
+      Nəticənin 70%-i qidalanmadan asılıdır. Aşpazlarımız hər
+      həftə təzə, makro tarazlı yeməklər hazırlayır — istər əzələ
+      qurmaq, istər yağ yandırmaq, istərsə formanı qorumaq üçün.
+    </p>
+    <p class="food__text">
+      Qida məhsullarımız tamamilə təbii qidalardan hazırlanır.
+      Heç bir kimyəvi əlavə yoxdur. Sifarişini ver, Bakı daxilindəki
+      ünvanına vaxtında çatdıraq.
+    </p>
+    <div class="food__badges">
+      <span class="food__badge">100% Təbii</span>
+      <span class="food__badge">Makro Tarazlı</span>
+      <span class="food__badge">Aşpaz Hazırlayır</span>
+      <span class="food__badge">Çatdırılma Var</span>
+    </div>
+    <a href="#elaqe" class="btn-primary">Yemək Planı Al</a>
+  </div>
+
+  <div class="food__images reveal d2">
+    <div class="food__img">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700&q=80" alt="Sağlam Yemək">
+    </div>
+    <div class="food__img">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Vegan Protein">
+    </div>
+    <div class="food__img">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500&q=80" alt="Protein Yemək">
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     TESTIMONIALS
+══════════════════════════════ -->
+<section class="testimonials" id="ugurlar">
+  <div class="testimonials__header reveal">
+    <span class="section-tag">Uğur Hekayələri</span>
+    <h2 class="section-title">NƏTICƏLƏR<br>DANIŞIR</h2>
+  </div>
+
+  <div class="testimonials__grid">
+
+    <div class="testimonial-card reveal d1">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p class="testimonial-card__text">
+        "Məşq və yemək planının birləşməsi hər şeyi dəyişdirdi.
+        5 ayda 18 kq itirdim və əvvəlkindən daha güclüyəm.
+        Məşqçilər gerçekten uzun vadəli düşünür."
+      </p>
+      <div class="testimonial-card__author">
+        <img class="testimonial-card__avatar"
+             src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&q=80"
+             alt="Tural B.">
+        <div>
+          <div class="testimonial-card__name">Tural B.</div>
+          <div class="testimonial-card__goal">5 Ayda 18 Kq Verdi</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal d2">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p class="testimonial-card__text">
+        "Fitway-in atmosferi Bakıdakı heç bir yerdə yoxdur.
+        Məşqçilər səni hər seansta daha yaxşı olmağa sövq edir.
+        Ciddi nəticə istəyən hər kəsə tövsiyə edirəm."
+      </p>
+      <div class="testimonial-card__author">
+        <img class="testimonial-card__avatar"
+             src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&q=80"
+             alt="Aida K.">
+        <div>
+          <div class="testimonial-card__name">Aida K.</div>
+          <div class="testimonial-card__goal">8 Kq Saf Əzələ Qazandı</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal d3">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p class="testimonial-card__text">
+        "Mağazadakı əlavə qidalar premium keyfiyyətdədir, yemək
+        planı isə həyatıma çox uyğundur. Bu qədər enerjili
+        özümü heç hiss etməmişdim. Şiddetle tavsiye edirəm!"
+      </p>
+      <div class="testimonial-card__author">
+        <img class="testimonial-card__avatar"
+             src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=80"
+             alt="Mikail S.">
+        <div>
+          <div class="testimonial-card__name">Mikail S.</div>
+          <div class="testimonial-card__goal">Maraton Qaçışçısı</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     CONSULTATION
+══════════════════════════════ -->
+<section class="consultation" id="elaqe">
+  <div class="consultation__inner">
+    <div class="reveal">
+      <span class="section-tag">Pulsuz Konsultasiya</span>
+      <h2 class="consultation__title">PULSUZ <span>KONSULTASİYA</span><br>ƏLDƏ ET</h2>
+      <p class="consultation__sub">
+        Transformasiyanın ilk addımını at. Formu doldur, komandamız
+        24 saat ərzində səninlə əlaqə saxlayacaq.
+      </p>
+    </div>
+
+    <div class="consult-form reveal d1">
+      <form id="consultForm" onsubmit="handleSubmit(event)" novalidate>
+        <div class="form-grid">
+
+          <div class="form-field">
+            <label for="fullname">Ad Soyad</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Adınızı daxil edin" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Telefon Nömrəsi</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="+994 50 000 00 00" required>
+          </div>
+
+          <div class="form-field">
+            <label for="goal">Əsas Hədəfiniz</label>
+            <select id="goal" name="goal" required>
+              <option value="" disabled selected>Hədəfinizi seçin</option>
+              <option>Çəki Vermək</option>
+              <option>Əzələ Qurumaq</option>
+              <option>Dözümlülüyü Artırmaq</option>
+              <option>İdmançı Performansı</option>
+              <option>Ümumi Sağlamlıq</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="plan">Üstünlük Verdiyiniz Plan</label>
+            <select id="plan" name="plan">
+              <option value="" disabled selected>Plan seçin</option>
+              <option>8 Seans — ₼64/ay</option>
+              <option>12 Seans — ₼100/ay</option>
+              <option>Limitsiz — ₼150/ay</option>
+            </select>
+          </div>
+
+          <div class="form-field form-field--full">
+            <label for="message">Əlavə Qeydlər</label>
+            <textarea id="message" name="message"
+                      placeholder="Fitness məqsədləriniz, zədə tarixçəniz, cədvəl üstünlüklərinizdən bəhs edin..."></textarea>
+          </div>
+
+        </div>
+
+        <div class="form-footer">
+          <button type="submit" class="btn-submit" id="submitBtn">Konsultasiya Tələb Et</button>
+          <p class="form-note">Məxfiliyinizə hörmət edirik. Məlumatlarınız heç vaxt paylaşılmır.</p>
+          <div class="form-success" id="successMsg">
+            ✓ Təşəkkür edirik! 24 saat ərzində sizinlə əlaqə saxlanılacaq.
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer>
+  <div class="footer__top">
+
+    <!-- Brand -->
+    <div>
+      <div class="footer__logo">FITWAY</div>
+      <p class="footer__desc">
+        Bakının ən tam fitness ekosistemi. Gym, Qida və Mağaza —
+        bir məkan, sonsuz nəticələr.
+      </p>
+      <div class="footer__socials">
+        <a href="https://www.instagram.com/fitway_gym/" target="_blank"
+           class="footer__social" title="Instagram Gym">IG</a>
+        <a href="https://www.facebook.com/fitwaybaku" target="_blank"
+           class="footer__social" title="Facebook">FB</a>
+        <a href="https://www.instagram.com/fitway_food/" target="_blank"
+           class="footer__social" title="Instagram Food">🍃</a>
+        <a href="https://www.instagram.com/fitway_store/" target="_blank"
+           class="footer__social" title="Instagram Store">🏪</a>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <div class="footer__col-title">Sürətli Keçid</div>
+      <ul class="footer__links">
+        <li><a href="#haqqimizda">Haqqımızda</a></li>
+        <li><a href="#murbiebler">Məşqçilər</a></li>
+        <li><a href="#planlar">Üzvlük Planları</a></li>
+        <li><a href="#qida">Fitway Food</a></li>
+        <li><a href="#ugurlar">Uğur Hekayələri</a></li>
+        <li><a href="#elaqe">Pulsuz Konsultasiya</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <div class="footer__col-title">Əlaqə</div>
+      <div class="footer__contact-item">
+        <span class="footer__contact-icon">📍</span>
+        <span>Bəsti Bağırova küç. 15/A, Bakı, Azərbaycan</span>
+      </div>
+      <div class="footer__contact-item">
+        <span class="footer__contact-icon">📞</span>
+        <span>+994 50 563 87 97 (Gym)<br>+994 50 977 17 88 (Food)</span>
+      </div>
+      <div class="footer__contact-item">
+        <span class="footer__contact-icon">✉️</span>
+        <span>gym@fitway.az<br>food@fitway.az</span>
+      </div>
+      <div class="footer__contact-item">
+        <span class="footer__contact-icon">🕐</span>
+        <span>B.ertəsi–Şənbə: 07:00 – 23:00<br>Bazar: 11:00 – 18:00</span>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <div class="footer__col-title">Xəbər Bülleteni</div>
+      <p class="footer__newsletter-desc">
+        Həftəlik məşq məsləhətləri, yemək ideyaları və
+        üzv eksklüziv təklifləri əldə et.
+      </p>
+      <div class="footer__newsletter-form">
+        <input type="email" class="footer__newsletter-input"
+               id="newsletterEmail" placeholder="E-poçt ünvanınız">
+        <button class="footer__newsletter-btn"
+                onclick="handleNewsletter()" type="button">→</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p class="footer__copy">&copy; 2026 <span>FITWAY</span> — Bütün hüquqlar qorunur.</p>
+    <div class="footer__legal">
+      <a href="#">Məxfilik Siyasəti</a>
+      <a href="#">İstifadə Şərtləri</a>
+      <a href="#">Çerez Siyasəti</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
